@@ -1,0 +1,65 @@
+[30-Jun-2026 19:22:16 Europe/Berlin] [2026-06-30 19:22:16] Uncaught PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\4 Contact Form System\config\database.php:33
+Stack trace:
+#0 C:\xampp\htdocs\4 Contact Form System\config\database.php(33): PDO->__construct('mysql:host=loca...', 'root', '', Array)
+#1 C:\xampp\htdocs\4 Contact Form System\config\auth.php(23): getConnection()
+#2 C:\xampp\htdocs\4 Contact Form System\login.php(24): loginUser('muhidiin', 'muhidiin123', true)
+#3 {main}
+
+[30-Jun-2026 19:22:25 Europe/Berlin] [2026-06-30 19:22:25] Uncaught PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\4 Contact Form System\config\database.php:33
+Stack trace:
+#0 C:\xampp\htdocs\4 Contact Form System\config\database.php(33): PDO->__construct('mysql:host=loca...', 'root', '', Array)
+#1 C:\xampp\htdocs\4 Contact Form System\config\auth.php(23): getConnection()
+#2 C:\xampp\htdocs\4 Contact Form System\login.php(24): loginUser('muhidiin', 'muhidiin123', true)
+#3 {main}
+
+[01-Jul-2026 08:11:08 Europe/Berlin] Login error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[01-Jul-2026 08:11:08 Europe/Berlin] [2026-07-01 08:11:08] Uncaught PDOException: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it in C:\xampp\htdocs\-- Contact Form System - Copy\config\database.php:33
+Stack trace:
+#0 C:\xampp\htdocs\-- Contact Form System - Copy\config\database.php(33): PDO->__construct('mysql:host=loca...', 'root', '', Array)
+#1 C:\xampp\htdocs\-- Contact Form System - Copy\config\auth.php(23): getConnection()
+#2 C:\xampp\htdocs\-- Contact Form System - Copy\login.php(27): loginUser('muhidiin', 'muhidiin123', true)
+#3 {main}
+
+[01-Jul-2026 08:13:27 Europe/Berlin] [2026-07-01 08:13:27] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\messages.php:11
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:13:35 Europe/Berlin] [2026-07-01 08:13:35] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\messages.php:11
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:14:46 Europe/Berlin] [2026-07-01 08:14:46] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\messages.php:11
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:16:52 Europe/Berlin] [2026-07-01 08:16:52] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\profile.php:19
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:17:18 Europe/Berlin] [2026-07-01 08:17:18] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\settings.php:11
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:17:29 Europe/Berlin] [2026-07-01 08:17:29] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\settings.php:11
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:17:52 Europe/Berlin] [2026-07-01 08:17:52] Uncaught Error: Call to undefined function validateCsrfToken() in C:\xampp\htdocs\-- Contact Form System - Copy\pages\profile.php:19
+Stack trace:
+#0 {main}
+
+[01-Jul-2026 08:18:35 Europe/Berlin] Invalid file type: image/webp
+[01-Jul-2026 08:38:47 Europe/Berlin] registerUser error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'field list'
+[01-Jul-2026 08:59:12 Europe/Berlin] [2026-07-01 08:59:12] Uncaught ErrorException: session_start(): Session cannot be started after headers have already been sent in C:\Users\pc\AppData\Local\Temp\opencode\test_flow.php:27
+Stack trace:
+#0 [internal function]: {closure}(2, 'session_start()...', 'C:\\Users\\pc\\App...', 27)
+#1 C:\Users\pc\AppData\Local\Temp\opencode\test_flow.php(27): session_start()
+#2 {main}
+
+[01-Jul-2026 08:59:32 Europe/Berlin] [2026-07-01 08:59:32] Uncaught ErrorException: session_regenerate_id(): Session ID cannot be regenerated after headers have already been sent in C:\xampp\htdocs\-- Contact Form System - Copy\config\auth.php:48
+Stack trace:
+#0 [internal function]: {closure}(2, 'session_regener...', 'C:\\xampp\\htdocs...', 48)
+#1 C:\xampp\htdocs\-- Contact Form System - Copy\config\auth.php(48): session_regenerate_id(true)
+#2 C:\Users\pc\AppData\Local\Temp\opencode\test_login.php(7): loginUser('muhidiin', 'muhidiin123')
+#3 {main}
+
